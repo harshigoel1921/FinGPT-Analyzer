@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-google-genai
+yfinance
+pandas
+scikit-learn
+python-dotenv
+PyPDF2
+plotly
